@@ -1,0 +1,12 @@
+{
+  "name": "Navy Amber",
+  "font": "Microsoft YaHei",
+  "numberFont": "Bahnschrift",
+  "colors": {
+    "dk1": "222B36", "lt1": "FFFFFF", "dk2": "16233A", "lt2": "EEF2F7",
+    "accent1": "16233A", "accent2": "C07A1E", "accent3": "2F6690",
+    "accent4": "9A5B0F", "accent5": "47525F", "accent6": "C3CCD8",
+    "hlink": "2F6690", "folHlink": "16233A"
+  },
+  "style": { "tint": "EEF2F7", "chart": "3D5A80", "titleRule": "single", "coverPanel": "main" }
+}

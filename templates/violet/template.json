@@ -1,0 +1,12 @@
+{
+  "name": "Violet",
+  "font": "Microsoft YaHei",
+  "numberFont": "Bahnschrift",
+  "colors": {
+    "dk1": "2B2A3A", "lt1": "FFFFFF", "dk2": "3A2A86", "lt2": "F5F2FD",
+    "accent1": "4B2F96", "accent2": "E8541F", "accent3": "2C64C0",
+    "accent4": "C9430F", "accent5": "4A4663", "accent6": "CEC3EE",
+    "hlink": "2C64C0", "folHlink": "4B2F96"
+  },
+  "style": { "tint": "F1ECFC", "chart": "6E56B5", "titleRule": "double", "coverPanel": "tint" }
+}
